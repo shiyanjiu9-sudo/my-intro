@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ダイの自己紹介</title>
+    <meta name="description" content="ダイの自己紹介ページです。得意なこと、興味があること、AIとの向き合い方について紹介します。">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <div class="avatar-container">
+                <img src="profile.png" alt="ダイのプロフィール画像" class="avatar">
+            </div>
+            <h1 class="fade-in-up">こんにちは、<span class="highlight">ダイ</span>です！</h1>
+            <p class="subtitle fade-in-up delay-1">新しい発見と、探求の旅へ</p>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="profile" class="about section hidden">
+            <div class="container">
+                <h2 class="section-title">Profile</h2>
+                <div class="cards">
+                    <div class="card stat-card hover-glow">
+                        <h3>得意なこと</h3>
+                        <p class="emoji-large">⚾</p>
+                        <p>野球</p>
+                    </div>
+                    <div class="card stat-card hover-glow">
+                        <h3>興味があること</h3>
+                        <p class="emoji-large">🔍</p>
+                        <p>物事の探索</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ai-vision" class="ai-vision section hidden">
+            <div class="container">
+                <h2 class="section-title">AIとの向き合い方</h2>
+                <div class="vision-grid">
+                    <div class="card vision-card hover-rise">
+                        <h3>自分にとってAIとはどういう存在か</h3>
+                        <p class="vision-text">可能性を広げてくれる<br><strong>仲間のような存在</strong>です。</p>
+                    </div>
+                    <div class="card vision-card hover-rise">
+                        <h3>今後AIとどう向き合いたいか</h3>
+                        <p class="vision-text">AIに<strong>頼りすぎない方法</strong>を探しながら<br>向き合いたいです。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="challenge" class="challenge section hidden">
+            <div class="container">
+                <h2 class="section-title">この授業での挑戦</h2>
+                <div class="challenge-box hover-glow">
+                    <ul class="challenge-list">
+                        <li>
+                            <span class="icon">💡</span>
+                            <span>自分の研究が便利になるようなアプリを作りたいです。</span>
+                        </li>
+                        <li>
+                            <span class="icon">🌍</span>
+                            <span>自分の興味のあることを調べてみたいです。</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dai. Built with curiosity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
